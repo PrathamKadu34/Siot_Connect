@@ -1,0 +1,23 @@
+{
+  "name": "siot-connect-2-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "SIOT CONNECT 2.0 — Smart Campus Management API",
+  "type": "module",
+  "engines": { "node": ">=20.0.0" },
+  "scripts": {
+    "start": "node src/http/server.js",
+    "start:express": "node src/http/server.js --adapter=express",
+    "dev": "node --watch src/http/server.js",
+    "test": "node --test test/*.test.js",
+    "db:migrate": "node src/adapters/postgres/migrate.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {}
+}

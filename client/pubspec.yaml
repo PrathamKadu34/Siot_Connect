@@ -1,0 +1,30 @@
+name: siot_connect
+description: SIOT CONNECT 2.0 — Smart Campus Management System for Saraswati Institute of Technology, Kharghar.
+publish_to: none
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.0
+  http: ^1.2.2
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+  connectivity_plus: ^6.0.5
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+  fl_chart: ^0.69.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/shared/

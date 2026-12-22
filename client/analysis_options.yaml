@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Allow widely compatible Material 3 APIs across Flutter 3.19–3.3x.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - .dart_tool/**
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    always_declare_return_types: true
+    avoid_print: true
+    sort_child_properties_last: true

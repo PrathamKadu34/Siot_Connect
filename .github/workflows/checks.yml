@@ -1,0 +1,34 @@
+name: SIOT CONNECT Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  core-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check shared spec parity and server tests
+        run: node scripts/run_all_checks.mjs
+
+  flutter-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Install dependencies
+        working-directory: client
+        run: flutter pub get
+      - name: Analyze
+        working-directory: client
+        run: flutter analyze
+      - name: Test
+        working-directory: client
+        run: flutter test
